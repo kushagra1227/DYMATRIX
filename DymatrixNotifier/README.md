@@ -29,8 +29,8 @@ DymatrixNotifier/
 
 ## Prerequisites
 
-- .NET 10 SDK → https://dotnet.microsoft.com/download
-- An OpenAI API key → https://platform.openai.com
+- .NET 10 SDK
+- An OpenAI API key
 - A Discord server where you can create a webhook
 
 ## Configuration

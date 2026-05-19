@@ -2,16 +2,13 @@ using DymatrixNotifier.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Controllers register karo
 builder.Services.AddControllers();
 
-// Interface ke saath services register karo
-// HttpClient automatically inject hoga constructor mein
+// Register services with their interfaces so they can be injected where needed
 builder.Services.AddHttpClient<ILlmService, LlmService>();
 builder.Services.AddHttpClient<IDiscordService, DiscordService>();
 
-// RateLimiter singleton hoga — poori app mein ek hi instance
-// taaki sab requests ek hi counter share karein
+// Singleton so all requests share the same rate limit counter
 builder.Services.AddSingleton<RateLimiterService>();
 
 builder.Services.AddLogging();
