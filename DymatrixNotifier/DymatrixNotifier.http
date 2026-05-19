@@ -1,0 +1,6 @@
+@DymatrixNotifier_HostAddress = http://localhost:5010
+
+GET {{DymatrixNotifier_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
